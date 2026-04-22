@@ -1,0 +1,21 @@
+{
+  "name": "elite-principles-skills",
+  "version": "1.0.0",
+  "description": "Source-grounded engineering philosophy skills for Claude Code",
+  "author": {
+    "name": "han-xudong",
+    "url": "https://github.com/han-xudong"
+  },
+  "homepage": "https://github.com/han-xudong/elite-principles-skills",
+  "repository": "https://github.com/han-xudong/elite-principles-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "engineering-philosophy",
+    "personas"
+  ],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "agents": "./agents/"
+}

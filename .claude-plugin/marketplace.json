@@ -1,0 +1,36 @@
+{
+  "name": "elite-principles",
+  "owner": {
+    "name": "han-xudong"
+  },
+  "metadata": {
+    "description": "Source-grounded engineering philosophy plugins and personas for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "elite-principles-skills",
+      "source": "./",
+      "description": "Source-grounded engineering philosophy skills, commands, and a persona recommender agent",
+      "author": {
+        "name": "han-xudong"
+      },
+      "homepage": "https://github.com/han-xudong/elite-principles-skills",
+      "repository": "https://github.com/han-xudong/elite-principles-skills",
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "personas",
+        "engineering-philosophy",
+        "skills",
+        "agents"
+      ],
+      "category": "developer-tools",
+      "tags": [
+        "persona-selection",
+        "workflow",
+        "coding"
+      ]
+    }
+  ]
+}
